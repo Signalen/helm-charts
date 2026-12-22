@@ -2,6 +2,32 @@ apiVersion: v1
 entries:
   backend:
   - apiVersion: v2
+    appVersion: 2.51.7
+    created: "2026-12-22T18:34:11.58369583Z"
+    dependencies:
+    - name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - postgresql
+      version: ~11.6.0
+    - name: rabbitmq
+      repository: https://charts.bitnami.com/bitnami
+      tags:
+      - rabbitmq
+      version: ~10.1.0
+    - name: elasticsearch
+      repository: https://helm.elastic.co
+      tags:
+      - elasticsearch
+      version: ~7.17.0
+    description: The API for the Signals application
+    digest: fe3e713133af525c385451ed7ce47abf7e3bef4337df6918cf8e16c2e694e832
+    name: backend
+    type: application
+    urls:
+    - https://github.com/Signalen/helm-charts/releases/download/backend-4.28.0/backend-4.28.0.tgz
+    version: 4.28.0
+  - apiVersion: v2
     appVersion: 2.51.1
     created: "2026-11-23T12:36:32.338726987Z"
     dependencies:
@@ -1857,6 +1883,16 @@ entries:
   classification:
   - apiVersion: v2
     appVersion: ad60447d1733473e30ab0a3ba53d58141cc1d250
+    created: "2026-12-22T18:34:11.906033881Z"
+    description: Machine learning prediction API
+    digest: 137f77e40260024ff8672561d3b12f8e3d971c27bf7c951d1e9ef1184a9e07d8
+    name: classification
+    type: application
+    urls:
+    - https://github.com/Signalen/helm-charts/releases/download/classification-4.28.0/classification-4.28.0.tgz
+    version: 4.28.0
+  - apiVersion: v2
+    appVersion: ad60447d1733473e30ab0a3ba53d58141cc1d250
     created: "2026-11-23T12:36:32.509510027Z"
     description: Machine learning prediction API
     digest: 3458c966fc2db861671605fd56d96304903de280ff5e04991d1aabbe21b298a1
@@ -2547,6 +2583,16 @@ entries:
     - https://github.com/Signalen/helm-charts/releases/download/classification-2.1.0/classification-2.1.0.tgz
     version: 2.1.0
   frontend:
+  - apiVersion: v2
+    appVersion: 2.27.26
+    created: "2026-12-22T18:34:12.159121465Z"
+    description: The web frontend for the Signals application
+    digest: e31ce49cdc687400b09e8d7a36f9a78c618c672a2daef8241ac608c7f8ce0329
+    name: frontend
+    type: application
+    urls:
+    - https://github.com/Signalen/helm-charts/releases/download/frontend-4.28.0/frontend-4.28.0.tgz
+    version: 4.28.0
   - apiVersion: v2
     appVersion: 2.27.21
     created: "2026-11-23T12:36:32.677924523Z"
